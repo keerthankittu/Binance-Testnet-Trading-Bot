@@ -1,0 +1,11 @@
+2026-04-15 14:31:00,827 - TradingBot - INFO - Successfully initialized Binance testnet client.
+2026-04-15 14:39:00,199 - TradingBot - INFO - Successfully initialized Binance testnet client.
+2026-04-15 14:39:00,200 - TradingBot - INFO - Sending order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-04-15 14:39:00,722 - TradingBot - INFO - Order successful: ID 13036659185, Status: NEW
+2026-04-15 14:50:47,491 - TradingBot - INFO - --- Starting new CLI session: SELL LIMIT ETHUSDT ---
+2026-04-15 14:50:47,492 - TradingBot - INFO - Input validation passed for LIMIT order of 0.05 ETHUSDT.
+2026-04-15 14:50:48,201 - TradingBot - INFO - Successfully initialized Binance testnet client.
+2026-04-15 14:50:48,201 - TradingBot - INFO - Sending order request: {'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.05, 'timeInForce': 'GTC', 'price': 3500.0}
+2026-04-15 14:50:48,829 - TradingBot - INFO - Order successful: ID 8644848591, Status: NEW
+2026-04-15 14:51:20,932 - TradingBot - INFO - --- Starting new CLI session: BUY LIMIT BTCUSDT ---
+2026-04-15 14:51:20,933 - TradingBot - WARNING - Validation Error: A valid positive price is required for LIMIT orders.
